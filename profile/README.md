@@ -2,25 +2,29 @@
 
 # Harder Labs
 
-**An independent venture lab in Austin, Texas.**
+**An independent studio in Austin, Texas.**
 
-We build and operate e-commerce brands, community platforms, and software products. We turn curious ideas into useful products, then keep improving them with real-world feedback.
+We build open source tools for developers and everyday use, and we run small commerce and community projects.
 
-[Explore the lab](https://harder.dev) · [Our projects](https://harder.dev/projects) · [About us](https://harder.dev/about) · [Get in touch](https://harder.dev/contact)
+[Explore the lab](https://harder.dev) · [Open source](https://harder.dev/open-source) · [Ventures](https://harder.dev/projects) · [Field notes](https://harder.dev/signals)
 
-## Ideas out in the wild
+## Open source
+
+| Project | What it does | Maintainer |
+| --- | --- | --- |
+| [DayDropCal](https://github.com/harder-labs/daydropcal) | An installable countdown calendar for daily surprises and activities. [Try the demo](https://daydropcal.com/demo) or self-host a private family calendar. | Harder Labs |
+| [SkillView](https://github.com/harder/gh-skillview) | A GitHub CLI extension to discover and manage AI agent skills and review changes to installed copies. | Kevin Harder |
+| [Scout for WinGet](https://github.com/harder/wingetscout) | A terminal UI for finding, installing, and updating Windows packages, with reviewable batch changes. | Kevin Harder |
+
+Kevin also contributes to Terminal.Gui, including [preserving inline output during terminal resize](https://github.com/tui-cs/Terminal.Gui/pull/5734) and [fixing Markdown rendering and testing Native AOT](https://github.com/tui-cs/Terminal.Gui/pull/5737).
+
+## Commerce and community ventures
 
 | Venture | What it does |
 | --- | --- |
 | [Hill Country Gear](https://hillcountrygear.com) | Guides, clothing, and gear for exploring the Texas Hill Country. |
-| [SharePuzzles](https://sharepuzzles.com) | A community puzzle exchange platform that helps people share puzzles and discover new ones. |
-| [Stellar Arcade](https://stellararcade.com) | A marketplace for retro electronics, sci-fi and fantasy collectibles, and trading card games. |
+| [SharePuzzles](https://sharepuzzles.com) | An upcoming network for finding nearby puzzle exchanges and sharing finished puzzles. |
+| [Stellar Arcade](https://stellararcade.com) | An upcoming collector shop for retro consoles, trading cards, vintage tabletop games, and sci-fi collectibles. |
 | [Austin Puzzle Exchange](https://austinpuzzles.com) | Free neighborhood puzzle exchanges in Austin, Texas, where neighbors share and discover jigsaw puzzles. |
 
-## From questions to working products
-
-- **Find the question.** Start with a real need or a community worth bringing together.
-- **Make it tangible.** Use practical engineering to put a working product in people's hands.
-- **Keep it useful.** Listen to customers and let evidence guide the next iteration.
-
-We also share what we learn about engineering, AI, and open source. Follow the [Signals reading list](https://harder.dev/signals) for releases we're watching.
+Read [Signals](https://harder.dev/signals) for field notes from our projects and an automated feed of engineering and AI releases.
